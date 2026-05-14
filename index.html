@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium 3D Portfolio</title>
+    <meta name="description" content="Modern futuristic dark UI 3D Portfolio">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@300;400;700&family=Montserrat:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Cinematic Loader -->
+    <div class="loader">
+        <img src="images/crsr.png" alt="Loader Image" style="height: 100px;">
+    </div>
+
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Background 3D Canvas for Bottle -->
+    <canvas id="hero-canvas"></canvas>
+
+    <!-- Burger Menu Button -->
+    <div class="burger-btn">
+        <span class="line line-1"></span>
+        <span class="line line-2"></span>
+        <span class="line line-3"></span>
+    </div>
+    <!-- Fullscreen Overlay Menu -->
+    <nav class="fullscreen-menu">
+        <div class="menu-items">
+            <a href="#home" class="menu-item"><img src="images/nav1.png" alt="HOME"></a>
+            <a href="#about" class="menu-item"><img src="images/nav2.png" alt="ABOUT"></a>
+            <a href="#shop" class="menu-item"><img src="images/nav3.png" alt="SHOP"></a>
+            <a href="#blog" class="menu-item"><img src="images/nav4.png" alt="BLOG"></a>
+        </div>
+    </nav>    
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator">
+        <span>SCROLL</span>
+        <div class="scroll-line"></div>
+    </div>
+
+    <!-- Smooth Scroll Wrapper -->
+    <div id="smooth-wrapper">
+        <div id="smooth-content">
+            
+            <!-- Sections for 3D Scroll Interaction -->
+            <section id="section-1" class="bottle-section">
+                <div class="logo-container">
+                    <img src="images/crsr.png" alt="Logo" class="top-logo">
+                </div>
+                <div class="hero-bg-container">
+                    <img src="images/hero.png" alt="Hero Background" class="hero-bg-img">
+                </div>
+            </section>
+            <section id="section-2" class="bottle-section">
+                <div class="section-content section-2-img-container">
+                    <img src="images/44acea85-b737-4cd5-8092-71722f13562e.png" alt="Section 2 Image" class="sec-2-img">
+                </div>
+            </section>
+            
+            <section id="section-3" class="bottle-section">
+                <div class="section-content">
+                    <div class="text-slider-bg slider-red-blue">
+                        <div class="slider-track">
+                            <span>SKRILIX ENERGY • PREMIUM QUALITY • SRK EDITION • </span>
+                            <span>SKRILIX ENERGY • PREMIUM QUALITY • SRK EDITION • </span>
+                        </div>
+                    </div>
+                    <!-- Section 3 Content can go here if needed -->
+                </div>
+            </section>
+
+            <section id="section-4" class="bottle-section">
+                <div class="section-content">
+                    <div class="text-slider-bg slider-green">
+                        <div class="slider-track">
+                            <span>LIMITLESS POWER • REFRESHING TASTE • STAY ENERGIZED • </span>
+                            <span>LIMITLESS POWER • REFRESHING TASTE • STAY ENERGIZED • </span>
+                        </div>
+                    </div>
+                    <!-- Section 4 Content can go here if needed -->
+                </div>
+            </section>
+
+            <section id="section-5" class="bottle-section">
+                <div class="section-content">
+                    <div class="text-slider-bg slider-sky-blue">
+                        <div class="slider-track">
+                            <span>PURE HYDRATION • PERFORMANCE • ZERO SUGAR • </span>
+                            <span>PURE HYDRATION • PERFORMANCE • ZERO SUGAR • </span>
+                        </div>
+                    </div>
+                    <!-- Section 5 Content can go here if needed -->
+                </div>
+            </section>
+
+            <!-- 9. Footer -->
+            <footer class="main-footer">
+                <div class="footer-content">
+                    <div class="footer-top">
+                        <img src="images/image.png" alt="Footer Image" class="footer-main-img">
+                    </div>
+                    <div class="footer-bottom">
+                        <div class="footer-nav-imgs">
+                            <img src="images/nav1.png" alt="NAV 1">
+                            <img src="images/nav2.png" alt="NAV 2">
+                            <img src="images/nav3.png" alt="NAV 3">
+                            <img src="images/nav4.png" alt="NAV 4">
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/environments/RoomEnvironment.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+    
+    <script src="js/three-bottle.js"></script>
+    <script src="js/gsap-animations.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
