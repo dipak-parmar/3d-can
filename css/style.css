@@ -836,6 +836,31 @@ h4 {
     position: relative;
 }
 
+.particles-container {
+    position: absolute;
+    top: 0;
+    width: 50%;
+    height: 100%;
+    z-index: 2; /* Above slider, below bottle (if bottle is at 5) */
+    pointer-events: none;
+}
+
+.particles-left {
+    left: 0;
+}
+
+.particles-right {
+    right: 0;
+}
+
+.particle {
+    position: absolute;
+    width: 40px; /* Base size, will be randomized in JS */
+    height: auto;
+    opacity: 0; /* Fade in via GSAP */
+    filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.2));
+}
+
 #section-3::before,
 #section-3::after {
     content: '';
