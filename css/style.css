@@ -933,18 +933,12 @@ h4 {
 }
 
 /* Colors */
-.slider-red-blue span {
-    background: linear-gradient(to right, #ff0000, #0022ff);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-}
-
-.slider-green span {
-    color: #39ff14; /* Neon Green */
-}
-
+.slider-red-blue span,
+.slider-green span,
 .slider-sky-blue span {
-    color: #00bfff; /* Sky Blue */
+    background: none;
+    -webkit-text-fill-color: initial;
+    color: #ffffff; /* Pure White */
 }
 
 /* Responsive Text Size */
